@@ -1,0 +1,17 @@
+﻿using System;
+Console.Write("Ingresa el primer numero: ");
+string Input1 = Console.ReadLine() ?? "";
+int Numero1 = int.Parse(Input1);
+Console.Write("Ingresa el segundo numero: ");
+string Input2 = Console.ReadLine() ?? "";
+int Numero2 = int.Parse(Input2);
+int Suma = Numero1 + Numero2;
+int Resta = Numero1 - Numero2;
+int Multiplicacion = Numero1 * Numero2;
+int Division = Numero1 / Numero2; 
+int Residuo = Numero1 % Numero2;   
+Console.WriteLine($"Suma: {Suma}");
+Console.WriteLine($"Resta: {Resta}");
+Console.WriteLine($"Multiplicacion: {Multiplicacion}");
+Console.WriteLine($"Division: {Division}");
+Console.WriteLine($"Residuo: {Residuo}");
